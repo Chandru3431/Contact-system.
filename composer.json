@@ -1,0 +1,20 @@
+{
+    "name": "bsc-cs/contact-form-php-mysql",
+    "description": "Contact Form with Mail Function and Database Storage Using PHP and MySQL - B.Sc. Computer Science Mini Project",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "B.Sc. Computer Science Student"
+        }
+    ],
+    "require": {
+        "php": ">=8.0",
+        "phpmailer/phpmailer": "^6.8"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true
+    }
+}

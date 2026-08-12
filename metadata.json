@@ -1,0 +1,6 @@
+{
+  "name": "Contact Form with Mail Function and Database Storage Using PHP and MySQL",
+  "description": "B.Sc. Computer Science mini project featuring a contact form, PHP server processing, MySQL database storage, mail notification, and secure admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
